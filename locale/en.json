@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek off-peak status",
+    "description": "Shows above the sidebar music player whether DeepSeek model API token usage is currently in the half-price off-peak window, with a countdown to the next price change. The current official rule applies: peak hours are 09:00–12:00 and 14:00–18:00 Beijing time on non-holiday weekdays; all other hours, including weekends and full public holidays, are half price. The bundled mainland China public-holiday calendar covers 2026–2027; the plugin does not fetch live price changes or cover 2028+ holidays until updated."
+  }
+}

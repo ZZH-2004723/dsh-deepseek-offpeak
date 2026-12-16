@@ -1,0 +1,3 @@
+- insert:
+    - id: deepseek-offpeak
+      name: '@local/dsh-deepseek-offpeak'
