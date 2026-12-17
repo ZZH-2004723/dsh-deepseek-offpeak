@@ -33,3 +33,7 @@ The entry registers with `sidebar.footer.action` (order 3), above the cyber-red-
 - DSH `^0.3.0-rc.2`
 - Client platform: `web`, injected into `@deepseek-ai/dsh-client-ui-sidebar`
 - Install this directory as a DSH plugin bundle. `cordis.patch.yml` registers the client module, and `client.js` renders the indicator; `index.js` is the empty host-side entry.
+
+## License
+
+[MIT](./LICENSE)
